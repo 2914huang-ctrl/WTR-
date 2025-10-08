@@ -1,0 +1,48 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Environments
+.venv/
+venv/
+env/
+.env
+.env.*
+Lib/
+Scripts/
+share/
+
+# Build & packaging
+build/
+dist/
+wheelhouse/
+*.egg-info/
+.eggs/
+
+# IDE & tools
+.vscode/
+.idea/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project data/outputs (large)
+outputs/
+data/
+
+# Logs & temp
+*.log
+*.tmp
+*.zip
+*.tar
+*.gz
+*.7z

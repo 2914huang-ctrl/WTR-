@@ -1,0 +1,35 @@
+asset: BTC
+param_version: "1.0.1-spec-unw"
+
+signal_mode: hour_native
+quantiles_include_current: false
+daily_mean_mode: unweighted
+hourly_mean_mode: unweighted   # AB: use simple mean per hour
+
+windows:
+  quantile_days: 155
+  min_periods: 200
+  risk_zone_count_window_days: 7
+
+thresholds:
+  q_sum_blue: 0.925
+  q_mean_blue: 0.70
+  q_sum_redA: 0.95
+  q_mean_redA: 0.68
+  q_sum_shock: 0.90
+  q_mean_shock: 0.75
+  shock_multiplier: 1.32
+  q_sum_pressure: 0.99
+  q_mean_pressure: 0.985
+  q_sum_event: 0.95
+  q_count7_sensitivity: 0.85
+shock:
+  multiplier: 1.32
+  sum_quantile_include_current: true
+  mean_quantile_include_current: false
+
+
+freq:
+  count14: 3
+  count30: 4
+

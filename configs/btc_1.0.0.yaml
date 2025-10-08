@@ -1,0 +1,25 @@
+# WTR v5 å‚æ•°ç¤ºä¾‹ï¼ˆBTC 1.0.0ï¼?asset: BTC
+param_version: "1.0.0"
+
+windows:
+  quantile_days: 155
+  min_periods: 60
+  risk_zone_count_window_days: 7
+
+thresholds:
+  # è“?/ çº¢A / æ©?/ å‹åŠ›ç‚?/ é»?  q_sum_blue: 0.925
+  q_mean_blue: 0.70
+  q_sum_redA: 0.95
+  q_mean_redA: 0.68
+  q_sum_shock: 0.90
+  q_mean_shock: 0.75
+  shock_multiplier: 1.2
+  q_sum_pressure: 0.99
+  q_mean_pressure: 0.985
+  q_sum_event: 0.95
+  q_count7_sensitivity: 0.95
+
+freq:
+  count14: 3
+  count30: 4
+
