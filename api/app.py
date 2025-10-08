@@ -18,7 +18,7 @@ if str(ROOT) not in sys.path:
 from views.overlay_render import render_overlay  # type: ignore
 from wtr_v5.params import ParamSet
 from wtr_v5.config import load_params_from_yaml
-from wtr_v5.orchestrator import run_pipeline as run_wtr_pipeline
+from wtr_v5.orchestrator2 import run_pipeline as run_wtr_pipeline
 from wtr_v5.conformance import run_checks as run_conformance_checks
 
 

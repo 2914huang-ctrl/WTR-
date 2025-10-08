@@ -44,6 +44,5 @@ Option B — Re-run pipeline locally, then serve via API
    - `python -m uvicorn api.app:app --host 0.0.0.0 --port 8000`
 
 Notes
-- CLI uses `wtr_v5/orchestrator2.py`; API currently imports `wtr_v5/orchestrator.py`. If exact parity is required, switch the API to use `orchestrator2`.
+- As of v1.0.1, both CLI and API use `wtr_v5/orchestrator2.py` for identical pipeline logic.
 - Do not commit `outputs/` or `data/` into Git; they are ignored via `.gitignore`.
-

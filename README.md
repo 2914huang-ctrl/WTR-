@@ -24,3 +24,6 @@ English folder name, Chinese content allowed inside code comments and docs.
 - 参见 `DEPLOY.md` 获取两种使用方式：
   - 使用现成快照直接启动 API（无需重跑管线）
   - 本地重跑管线后启动 API
+
+版本说明
+- 自 v1.0.1 起，CLI 与 API 同步使用 `wtr_v5/orchestrator2.py`，运行逻辑一致。
